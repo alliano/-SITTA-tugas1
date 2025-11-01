@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard - SITTA UT</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  </head>
+  <body>
+    <div class="main-container">
+      <header class="main-header">
+        <div class="header-left">
+          <img src="./assets/logo-ut.png" alt="Logo Universitas Terbuka" class="logo" />
+          <div class="header-text">
+            <h1>SITTA</h1>
+            <p id="greeting"></p>
+          </div>
+        </div>
+        <nav class="main-nav">
+          <ul>
+            <li><a href="dashboard.html" class="beranda active">Beranda</a></li>
+            <li><a href="tracking.html" class="tracking">Tracking</a></li>
+            <li><a href="stok.html" class="stok">Stok Bahan Ajar</a></li>
+            <li><a href="#" class="laporan">Laporan</a></li>
+            <li><a href="#" class="histori">Histori</a></li>
+            <li><a href="#" onclick="logout()" class="logout">Logout</a></li>
+          </ul>
+        </nav>
+      </header>
+
+      <main class="dashboard-content">
+        <div id="dashboard-widgets" class="dashboard-widgets"></div>
+
+        <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 20px">
+          <section class="card">
+            <h2>Grafik Distribusi Stok</h2>
+            <canvas id="stokChart"></canvas>
+          </section>
+
+          <section class="card">
+            <h2>Aktivitas Terkini</h2>
+            <table id="activityTable" class="activity-table">
+              <thead>
+                <tr>
+                  <th>Nomor DO</th>
+                  <th>Penerima</th>
+                  <th>Ekspedisi</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </section>
+        </div>
+      </main>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

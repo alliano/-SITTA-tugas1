@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Informasi Stok Bahan Ajar - SITTA UT</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="main-container">
+      <header class="main-header">
+        <div class="header-left">
+          <img src="./assets/logo-ut.png" alt="Logo Universitas Terbuka" class="logo" />
+          <div class="header-text">
+            <h1>SITTA</h1>
+            <p id="greeting"></p>
+          </div>
+        </div>
+        <nav class="main-nav">
+          <ul>
+            <li><a href="dashboard.html" class="beranda">Beranda</a></li>
+            <li><a href="tracking.html" class="tracking">Tracking</a></li>
+            <li><a href="stok.html" class="stok active">Stok Bahan Ajar</a></li>
+            <li><a href="#" class="laporan">Laporan</a></li>
+            <li><a href="#" class="histori">Histori</a></li>
+            <li><a href="#" onclick="logout()" class="logout">Logout</a></li>
+          </ul>
+        </nav>
+      </header>
+
+      <main class="dashboard-content">
+        <section class="card">
+          <h2>Tambah Stok Baru</h2>
+          <form id="tambahStokForm" class="stok-form">
+            <div class="form-group">
+              <label for="kodeLokasi">Kode Lokasi:</label>
+              <input type="text" id="kodeLokasi" required />
+            </div>
+            <div class="form-group">
+              <label for="kodeBarang">Kode Barang:</label>
+              <input type="text" id="kodeBarang" required />
+            </div>
+            <div class="form-group">
+              <label for="namaBarang">Nama Barang:</label>
+              <input type="text" id="namaBarang" required />
+            </div>
+            <div class="form-group">
+              <label for="jenisBarang">Jenis Barang:</label>
+              <input type="text" id="jenisBarang" required />
+            </div>
+            <div class="form-group">
+              <label for="edisi">Edisi:</label>
+              <input type="text" id="edisi" required />
+            </div>
+            <div class="form-group">
+              <label for="stok">Jumlah Stok:</label>
+              <input type="number" id="stok" required />
+            </div>
+            <div class="form-group">
+              <label for="cover">URL Cover:</label>
+              <input type="text" id="cover" placeholder="img/nama_gambar.jpg" required />
+            </div>
+            <button type="submit" class="btn">Tambah</button>
+          </form>
+        </section>
+
+        <section class="card">
+          <h2>Data Stok Tersedia</h2>
+          <table id="stokTable" class="stok-table">
+            <thead>
+              <tr>
+                <th>Kode Lokasi</th>
+                <th>Kode Barang</th>
+                <th>Nama Barang</th>
+                <th>Jenis</th>
+                <th>Edisi</th>
+                <th>Stok</th>
+                <th>Cover</th>
+              </tr>
+            </thead>
+            <tbody>
+              <!-- Data stok akan dimuat secara dinamis -->
+            </tbody>
+          </table>
+        </section>
+      </main>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

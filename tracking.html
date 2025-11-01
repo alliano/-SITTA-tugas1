@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tracking Pengiriman - SITTA UT</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  </head>
+
+  <body class="tracking-page">
+    <div class="main-container">
+      <header class="main-header">
+        <div class="header-left">
+          <img src="./assets/logo-ut.png" alt="Logo Universitas Terbuka" class="logo" />
+          <div class="header-text">
+            <h1>SITTA</h1>
+            <p id="greeting"></p>
+          </div>
+        </div>
+        <nav class="main-nav">
+          <ul>
+            <li><a href="dashboard.html" class="beranda">Beranda</a></li>
+            <li><a href="tracking.html" class="tracking active">Tracking</a></li>
+            <li><a href="stok.html" class="stok">Stok Bahan Ajar</a></li>
+            <li><a href="#" class="laporan">Laporan</a></li>
+            <li><a href="#" class="histori">Histori</a></li>
+            <li><a href="#" onclick="logout()" class="logout">Logout</a></li>
+          </ul>
+        </nav>
+      </header>
+
+      <main class="dashboard-content">
+        <section class="card tracking-intro">
+          <h2>Lacak Pengiriman Anda</h2>
+          <p>Masukkan Nomor Delivery Order Anda untuk melihat status dan riwayat perjalanan paket bahan ajar.</p>
+
+          <div class="tracking-form-wrapper">
+            <form id="trackingForm" class="tracking-form">
+              <div class="input-group">
+                <i class="fas fa-search"></i>
+                <input type="text" id="nomorDO" placeholder="nomer DO" required />
+              </div>
+              <button type="submit" class="btn">Lacak Sekarang</button>
+            </form>
+          </div>
+
+          <div class="quick-track">
+            <h3>Coba Lacak:</h3>
+            <div class="quick-track-list">
+              <span class="quick-track-item">2023001234</span>
+              <span class="quick-track-item">2023005678</span>
+            </div>
+          </div>
+        </section>
+
+        <div id="trackingResult" class="tracking-result"></div>
+      </main>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

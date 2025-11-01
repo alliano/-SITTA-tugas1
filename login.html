@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login - SITTA UT</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="login-page">
+    <main class="login-container">
+      <h2>Login SITTA</h2>
+      <form id="loginForm">
+        <div class="form-group">
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" required />
+        </div>
+        <div class="form-group">
+          <label for="password">Password:</label>
+          <input type="password" id="password" name="password" required />
+        </div>
+        <button type="submit" class="btn">Login</button>
+      </form>
+      <div class="login-links">
+        <a onclick="openModal('lupaPasswordModal')">Lupa Password</a>
+        <a onclick="openModal('daftarModal')">Daftar</a>
+      </div>
+    </main>
+
+    <!-- Modal Alert Login Gagal -->
+    <div id="alertModal" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('alertModal')">&times;</span>
+        <p>email/password yang anda masukkan salah</p>
+      </div>
+    </div>
+
+    <!-- Modal Lupa Password -->
+    <div id="lupaPasswordModal" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('lupaPasswordModal')">&times;</span>
+        <h3>Lupa Password</h3>
+        <p>Silakan hubungi administrator untuk reset password Anda.</p>
+        <p>Email: admin@ut.ac.id</p>
+      </div>
+    </div>
+
+    <!-- Modal Daftar -->
+    <div id="daftarModal" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('daftarModal')">&times;</span>
+        <h3>Pendaftaran Akun Baru</h3>
+        <p>Untuk saat ini, pendaftaran akun baru ditangani langsung oleh UT-Daerah. Silakan menghubungi petugas terkait.</p>
+      </div>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
